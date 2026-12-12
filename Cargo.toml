@@ -1,0 +1,40 @@
+[package]
+name = "abrevo"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+description = "abrevo: a read-only Brevo (ex-Sendinblue) CLI for agents, with compact TOON output"
+authors = ["Fernando Rodriguez Romero <f@frr.dev>"]
+homepage = "https://frr.dev"
+license = "MIT"
+repository = "https://github.com/frr149/abrevo"
+readme = "README.md"
+keywords = ["brevo", "sendinblue", "cli", "llm", "toon"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+toml = "0.8"
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "6"
+toon-format = { version = "0.4.4", default-features = false }
+sha2 = "0.10"
+
+[dev-dependencies]
+proptest = "1"
+
+# Same rationale as lql's ADR 0001: line-tables-only debuginfo keeps file:line
+# in backtraces while cutting link and code-signing time on macOS.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.test]
+debug = "line-tables-only"
+
+# The profile that 'dist' will build with
+[profile.dist]
+inherits = "release"
+lto = "thin"

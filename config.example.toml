@@ -1,0 +1,14 @@
+# abrevo configuration. Copy to ~/.config/abrevo/config.toml (or point
+# ABREVO_CONFIG at it). This file is OPTIONAL: with BREVO_API_KEY exported,
+# abrevo needs no config at all. Unknown keys are an error, not ignored.
+
+# A shell command that prints the API key on stdout (run with `sh -c`).
+# abrevo never stores the key. Examples:
+#   api_key_cmd = "op read 'op://<vault>/Brevo/api-key'"        # 1Password
+#   api_key_cmd = "pass show brevo/api-key"                      # pass
+#   api_key_cmd = "security find-generic-password -s brevo -w"   # macOS keychain
+# api_key_cmd = "op read 'op://<vault>/Brevo/api-key'"
+
+[defaults]
+# Rows per listing when --limit is not given (1..=1000).
+limit = 50

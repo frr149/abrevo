@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t">
+  <title id="t">abrevo: an agent in a black suit, for agents</title>
+  <defs>
+    <clipPath id="frame"><rect width="512" height="512" rx="96"/></clipPath>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03130a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#03130a" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="512" height="512" fill="#03130a"/>
+    <g font-family="Menlo, 'DejaVu Sans Mono', monospace" font-size="22" font-weight="700" text-anchor="middle">
+    <text x="18" y="291" fill="#c8ffd8" fill-opacity="0.85">#</text>
+    <text x="18" y="267" fill="#22c55e" fill-opacity="0.77">3</text>
+    <text x="18" y="243" fill="#22c55e" fill-opacity="0.69">4</text>
+    <text x="18" y="219" fill="#22c55e" fill-opacity="0.61">|</text>
+    <text x="18" y="195" fill="#22c55e" fill-opacity="0.53">6</text>
+    <text x="18" y="171" fill="#22c55e" fill-opacity="0.45">+</text>
+    <text x="18" y="147" fill="#22c55e" fill-opacity="0.37">R</text>
+    <text x="18" y="123" fill="#22c55e" fill-opacity="0.29">3</text>
+    <text x="48" y="479" fill="#c8ffd8" fill-opacity="0.85">2</text>
+    <text x="48" y="455" fill="#22c55e" fill-opacity="0.77">5</text>
+    <text x="48" y="431" fill="#22c55e" fill-opacity="0.69">$</text>
+    <text x="48" y="407" fill="#22c55e" fill-opacity="0.61">@</text>
+    <text x="48" y="383" fill="#22c55e" fill-opacity="0.53">4</text>
+    <text x="48" y="359" fill="#22c55e" fill-opacity="0.45">o</text>
+    <text x="48" y="335" fill="#22c55e" fill-opacity="0.37">5</text>
+    <text x="48" y="311" fill="#22c55e" fill-opacity="0.29">A</text>
+    <text x="48" y="287" fill="#22c55e" fill-opacity="0.21">$</text>
+    <text x="78" y="20" fill="#c8ffd8" fill-opacity="0.85">v</text>
+    <text x="78" y="-4" fill="#22c55e" fill-opacity="0.77">O</text>
+    <text x="108" y="23" fill="#c8ffd8" fill-opacity="0.85">3</text>
+    <text x="108" y="-1" fill="#22c55e" fill-opacity="0.77">v</text>
+    <text x="138" y="7" fill="#c8ffd8" fill-opacity="0.85">8</text>
+    <text x="168" y="256" fill="#c8ffd8" fill-opacity="0.85">9</text>
+    <text x="168" y="232" fill="#22c55e" fill-opacity="0.77">|</text>
+    <text x="168" y="208" fill="#22c55e" fill-opacity="0.69">7</text>
+    <text x="168" y="184" fill="#22c55e" fill-opacity="0.61">B</text>
+    <text x="168" y="160" fill="#22c55e" fill-opacity="0.53">]</text>
+    <text x="168" y="136" fill="#22c55e" fill-opacity="0.45">A</text>
+    <text x="168" y="112" fill="#22c55e" fill-opacity="0.37">b</text>
+    <text x="168" y="88" fill="#22c55e" fill-opacity="0.29">6</text>
+    <text x="168" y="64" fill="#22c55e" fill-opacity="0.21">R</text>
+    <text x="168" y="40" fill="#22c55e" fill-opacity="0.13">B</text>
+    <text x="168" y="16" fill="#22c55e" fill-opacity="0.08">O</text>
+    <text x="168" y="-8" fill="#22c55e" fill-opacity="0.08">r</text>
+    <text x="198" y="341" fill="#c8ffd8" fill-opacity="0.85">A</text>
+    <text x="198" y="317" fill="#22c55e" fill-opacity="0.77">4</text>
+    <text x="198" y="293" fill="#22c55e" fill-opacity="0.69">B</text>
+    <text x="198" y="269" fill="#22c55e" fill-opacity="0.61">3</text>
+    <text x="198" y="245" fill="#22c55e" fill-opacity="0.53">V</text>
+    <text x="198" y="221" fill="#22c55e" fill-opacity="0.45">e</text>
+    <text x="198" y="197" fill="#22c55e" fill-opacity="0.37">:</text>
+    <text x="228" y="504" fill="#c8ffd8" fill-opacity="0.85">&lt;</text>
+    <text x="228" y="480" fill="#22c55e" fill-opacity="0.77">&amp;</text>
+    <text x="228" y="456" fill="#22c55e" fill-opacity="0.69">R</text>
+    <text x="228" y="432" fill="#22c55e" fill-opacity="0.61">&amp;</text>
+    <text x="228" y="408" fill="#22c55e" fill-opacity="0.53">+</text>
+    <text x="228" y="384" fill="#22c55e" fill-opacity="0.45">]</text>
+    <text x="228" y="360" fill="#22c55e" fill-opacity="0.37">o</text>
+    <text x="228" y="336" fill="#22c55e" fill-opacity="0.29">b</text>
+    <text x="228" y="312" fill="#22c55e" fill-opacity="0.21">o</text>
+    <text x="228" y="288" fill="#22c55e" fill-opacity="0.13">5</text>
+    <text x="228" y="264" fill="#22c55e" fill-opacity="0.08">B</text>
+    <text x="228" y="240" fill="#22c55e" fill-opacity="0.08">]</text>
+    <text x="258" y="497" fill="#c8ffd8" fill-opacity="0.85">&gt;</text>
+    <text x="258" y="473" fill="#22c55e" fill-opacity="0.77">%</text>
+    <text x="258" y="449" fill="#22c55e" fill-opacity="0.69">[</text>
+    <text x="258" y="425" fill="#22c55e" fill-opacity="0.61">E</text>
+    <text x="258" y="401" fill="#22c55e" fill-opacity="0.53">4</text>
+    <text x="258" y="377" fill="#22c55e" fill-opacity="0.45">7</text>
+    <text x="258" y="353" fill="#22c55e" fill-opacity="0.37">/</text>
+    <text x="258" y="329" fill="#22c55e" fill-opacity="0.29">@</text>
+    <text x="258" y="305" fill="#22c55e" fill-opacity="0.21">a</text>
+    <text x="258" y="281" fill="#22c55e" fill-opacity="0.13">&gt;</text>
+    <text x="258" y="257" fill="#22c55e" fill-opacity="0.08">9</text>
+    <text x="258" y="233" fill="#22c55e" fill-opacity="0.08">:</text>
+    <text x="258" y="209" fill="#22c55e" fill-opacity="0.08">@</text>
+    <text x="288" y="0" fill="#c8ffd8" fill-opacity="0.85">A</text>
+    <text x="318" y="281" fill="#c8ffd8" fill-opacity="0.85">=</text>
+    <text x="318" y="257" fill="#22c55e" fill-opacity="0.77">E</text>
+    <text x="318" y="233" fill="#22c55e" fill-opacity="0.69">:</text>
+    <text x="318" y="209" fill="#22c55e" fill-opacity="0.61">R</text>
+    <text x="318" y="185" fill="#22c55e" fill-opacity="0.53">&amp;</text>
+    <text x="318" y="161" fill="#22c55e" fill-opacity="0.45">4</text>
+    <text x="318" y="137" fill="#22c55e" fill-opacity="0.37">5</text>
+    <text x="318" y="113" fill="#22c55e" fill-opacity="0.29">}</text>
+    <text x="318" y="89" fill="#22c55e" fill-opacity="0.21">;</text>
+    <text x="318" y="65" fill="#22c55e" fill-opacity="0.13">4</text>
+    <text x="318" y="41" fill="#22c55e" fill-opacity="0.08">3</text>
+    <text x="348" y="277" fill="#c8ffd8" fill-opacity="0.85">[</text>
+    <text x="348" y="253" fill="#22c55e" fill-opacity="0.77">*</text>
+    <text x="348" y="229" fill="#22c55e" fill-opacity="0.69">=</text>
+    <text x="348" y="205" fill="#22c55e" fill-opacity="0.61">1</text>
+    <text x="348" y="181" fill="#22c55e" fill-opacity="0.53">&amp;</text>
+    <text x="348" y="157" fill="#22c55e" fill-opacity="0.45">=</text>
+    <text x="348" y="133" fill="#22c55e" fill-opacity="0.37">a</text>
+    <text x="348" y="109" fill="#22c55e" fill-opacity="0.29">V</text>
+    <text x="348" y="85" fill="#22c55e" fill-opacity="0.21">7</text>
+    <text x="348" y="61" fill="#22c55e" fill-opacity="0.13">:</text>
+    <text x="348" y="37" fill="#22c55e" fill-opacity="0.08">3</text>
+    <text x="348" y="13" fill="#22c55e" fill-opacity="0.08">e</text>
+    <text x="378" y="254" fill="#c8ffd8" fill-opacity="0.85">o</text>
+    <text x="378" y="230" fill="#22c55e" fill-opacity="0.77">#</text>
+    <text x="378" y="206" fill="#22c55e" fill-opacity="0.69">#</text>
+    <text x="378" y="182" fill="#22c55e" fill-opacity="0.61">:</text>
+    <text x="378" y="158" fill="#22c55e" fill-opacity="0.53">5</text>
+    <text x="378" y="134" fill="#22c55e" fill-opacity="0.45">a</text>
+    <text x="378" y="110" fill="#22c55e" fill-opacity="0.37">%</text>
+    <text x="378" y="86" fill="#22c55e" fill-opacity="0.29">#</text>
+    <text x="408" y="244" fill="#c8ffd8" fill-opacity="0.85">$</text>
+    <text x="408" y="220" fill="#22c55e" fill-opacity="0.77">A</text>
+    <text x="408" y="196" fill="#22c55e" fill-opacity="0.69">}</text>
+    <text x="408" y="172" fill="#22c55e" fill-opacity="0.61">@</text>
+    <text x="408" y="148" fill="#22c55e" fill-opacity="0.53">=</text>
+    <text x="408" y="124" fill="#22c55e" fill-opacity="0.45">*</text>
+    <text x="408" y="100" fill="#22c55e" fill-opacity="0.37">v</text>
+    <text x="408" y="76" fill="#22c55e" fill-opacity="0.29">9</text>
+    <text x="438" y="44" fill="#c8ffd8" fill-opacity="0.85">9</text>
+    <text x="438" y="20" fill="#22c55e" fill-opacity="0.77">v</text>
+    <text x="438" y="-4" fill="#22c55e" fill-opacity="0.69">v</text>
+    <text x="498" y="146" fill="#c8ffd8" fill-opacity="0.85">[</text>
+    <text x="498" y="122" fill="#22c55e" fill-opacity="0.77">0</text>
+    <text x="498" y="98" fill="#22c55e" fill-opacity="0.69">9</text>
+    <text x="498" y="74" fill="#22c55e" fill-opacity="0.61">@</text>
+    <text x="498" y="50" fill="#22c55e" fill-opacity="0.53">|</text>
+    <text x="498" y="26" fill="#22c55e" fill-opacity="0.45">+</text>
+    <text x="498" y="2" fill="#22c55e" fill-opacity="0.37">V</text>
+    </g>
+    <rect width="512" height="512" fill="url(#fade)"/>
+    <!-- suit -->
+    <path d="M60 512 C70 440 120 402 196 384 L256 372 L316 384 C392 402 442 440 452 512 Z" fill="#050605" stroke="#22c55e" stroke-opacity="0.55" stroke-width="3"/>
+    <!-- neck -->
+    <path d="M222 318 L290 318 L294 372 L218 372 Z" fill="#b8916c"/>
+    <!-- shirt -->
+    <path d="M214 368 L298 368 L256 470 Z" fill="#f4f6f4"/>
+    <!-- collar points -->
+    <path d="M214 366 L256 380 L240 404 Z M298 366 L256 380 L272 404 Z" fill="#ffffff" stroke="#c9d1cb" stroke-width="1.5"/>
+    <!-- tie -->
+    <path d="M248 380 L264 380 L261 394 L251 394 Z" fill="#0b0d0c"/>
+    <path d="M251 394 L261 394 L267 462 L256 476 L245 462 Z" fill="#0b0d0c"/>
+    <!-- lapels -->
+    <path d="M196 384 L232 372 L256 476 L222 444 L232 424 L204 412 Z" fill="#0d100e" stroke="#1d2a21" stroke-width="2"/>
+    <path d="M316 384 L280 372 L256 476 L290 444 L280 424 L308 412 Z" fill="#0d100e" stroke="#1d2a21" stroke-width="2"/>
+    <!-- lapel pin -->
+    <circle cx="198" cy="436" r="13" fill="#22c55e"/>
+    <text x="198" y="442" font-family="Menlo, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="700" fill="#03130a" text-anchor="middle">B</text>
+    <!-- head -->
+    <ellipse cx="190" cy="262" rx="11" ry="20" fill="#a98262"/>
+    <ellipse cx="322" cy="262" rx="11" ry="20" fill="#a98262"/>
+    <path d="M190 236 C190 168 220 142 256 142 C292 142 322 168 322 236 C322 300 296 336 256 336 C216 336 190 300 190 236 Z" fill="#c49c76"/>
+    <!-- hair -->
+    <path d="M186 234 C180 168 214 128 258 128 C302 128 334 164 326 234 C318 200 306 182 290 174 C262 184 222 182 200 176 C192 192 188 210 186 234 Z" fill="#14110f"/>
+    <!-- sunglasses -->
+    <path d="M194 234 L318 234 L318 242 L194 242 Z" fill="#050505"/>
+    <path d="M200 238 L250 238 L246 262 C230 266 212 266 204 260 Z" fill="#050505"/>
+    <path d="M262 238 L312 238 L308 260 C300 266 282 266 266 262 Z" fill="#050505"/>
+    <path d="M208 246 L232 246" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-opacity="0.9"/>
+    <path d="M270 246 L294 246" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-opacity="0.9"/>
+    <!-- mouth: flat, unreadable -->
+    <path d="M238 304 L274 304" stroke="#7d5a40" stroke-width="4" stroke-linecap="round"/>
+    <!-- earpiece and curly cord -->
+    <circle cx="326" cy="266" r="6" fill="#e8eee9"/>
+    <path d="M328 272 c10 6 -10 10 0 16 c10 6 -10 10 0 16 c10 6 -10 10 0 16 c10 6 -10 10 0 16 c10 6 -10 10 2 18 L334 380" fill="none" stroke="#e8eee9" stroke-width="3" stroke-linecap="round" stroke-opacity="0.9"/>
+    <!-- wordmark -->
+    <rect x="96" y="30" width="320" height="76" rx="18" fill="#03130a" fill-opacity="0.82"/>
+    <text x="256" y="88" font-family="Menlo, 'DejaVu Sans Mono', monospace" font-size="60" font-weight="700" fill="#4ade80" text-anchor="middle" letter-spacing="2">abrevo</text>
+  </g>
+</svg>
