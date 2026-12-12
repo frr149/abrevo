@@ -9,7 +9,7 @@ on:
         required: true
         type: string
 
-permissions: {}
+# No workflow-level `permissions:` here: in a called workflow it caps the job below (startup_failure in v0.1.1).
 
 jobs:
   publish:
