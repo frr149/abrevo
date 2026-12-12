@@ -35,3 +35,8 @@ aarch64-apple-darwin = "macos-15"
 "actions/checkout" = "d23441a48e516b6c34aea4fa41551a30e30af803" # v6
 "actions/upload-artifact" = "b7c566a772e6b6bfb58ed0dc250532a479d7789f" # v6
 "actions/download-artifact" = "37930b1c2abaa49bbe596cd826c3c89aef350131" # v7
+
+# The custom tap job checks out this repo (token-guard) with GITHUB_TOKEN: it needs contents: read, which dist
+# does not grant to publish jobs by default (startup_failure in v0.1.1 and v0.1.2).
+[dist.github-custom-job-permissions]
+"publish-homebrew" = { contents = "read" }
