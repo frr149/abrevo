@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2](https://github.com/frr149/abrevo/releases/tag/v0.1.2) - 2026-12-12
+
+### Fixed
+
+- Release workflow: v0.1.1 was tagged but never built (the Homebrew publish
+  job failed to start). Same contents as v0.1.1.
+
 ## [0.1.1](https://github.com/frr149/abrevo/releases/tag/v0.1.1) - 2026-12-12
 
 ### Security
